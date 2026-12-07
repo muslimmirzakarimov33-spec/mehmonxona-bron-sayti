@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Registon Hotel — Mehmonxona va Xonalarni Bron Qilish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigatsiya -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Grand <span>Registon</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#rooms">Xonalar</a></li>
+                    <li><a href="#services">Xizmatlar</a></li>
+                    <li><a href="#booking">Bron qilish</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Asosiy ekran (Hero) -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container hero-content">
+                <h1>Qulaylik va Hashamat Maskani</h1>
+                <p>Zamonaviy xonalar, yuqori darajadagi xizmat ko‘rsatish va unutilmas dam olish tajribasi.</p>
+                <a href="#booking" class="btn btn-primary">Hoziroq bron qilish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Xonalar bo'limi -->
+    <section id="rooms" class="section">
+        <div class="container">
+            <h2 class="section-title">Bizning Xonalarimiz</h2>
+            <p class="section-subtitle">O‘zingizga mos qulaylik darajasini tanlang</p>
+
+            <!-- Filtrlash tugmalari -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="standard">Standart</button>
+                <button class="filter-btn" data-filter="lux">Lyuks</button>
+                <button class="filter-btn" data-filter="vip">VIP Suite</button>
+            </div>
+
+            <div class="rooms-grid" id="roomsGrid">
+                <!-- 1-xona -->
+                <div class="room-card" data-category="standard">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80" alt="Standart xona">
+                    <div class="room-info">
+                        <span class="badge">Standart</span>
+                        <h3>Standart Ikki Kishilik Xona</h3>
+                        <p>Bepul Wi-Fi, konditsioner, Smart TV va shahar manzarasi.</p>
+                        <div class="room-footer">
+                            <span class="price">450 000 so'm <small>/ kecha</small></span>
+                            <button class="btn btn-outline select-room-btn" data-room="Standart (450 000 so'm)" data-price="450000">Tanlash</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2-xona -->
+                <div class="room-card" data-category="lux">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Lyuks xona">
+                    <div class="room-info">
+                        <span class="badge badge-gold">Lyuks</span>
+                        <h3>Junior Lyuks Xona</h3>
+                        <p>Keng mehmonxona hududi, mini-bar, nonushta va basseyn xizmati kiritilgan.</p>
+                        <div class="room-footer">
+                            <span class="price">850 000 so'm <small>/ kecha</small></span>
+                            <button class="btn btn-outline select-room-btn" data-room="Junior Lyuks (850 000 so'm)" data-price="850000">Tanlash</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-xona -->
+                <div class="room-card" data-category="vip">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="VIP Suite">
+                    <div class="room-info">
+                        <span class="badge badge-vip">VIP</span>
+                        <h3>Qirollik VIP Suite</h3>
+                        <p>2 xonali apartament, shaxsiy jakuzi, panoramali oyna va 24/7 xizmat.</p>
+                        <div class="room-footer">
+                            <span class="price">1 500 000 so'm <small>/ kecha</small></span>
+                            <button class="btn btn-outline select-room-btn" data-room="VIP Suite (1 500 000 so'm)" data-price="1500000">Tanlash</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qo'shimcha xizmatlar -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Mehmonxona Xizmatlari</h2>
+            <p class="section-subtitle">Dam olishingiz yanada maroqli o‘tishi uchun barcha sharoitlar</p>
+            <div class="services-grid">
+                <div class="service-box">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Restoran va Nonushta</h3>
+                    <p>Milliy va Yevropa taomlari, har kuni ertalabki shved stoli.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon">🏊‍♂️</div>
+                    <h3>SPA va Basseyn</h3>
+                    <p>Yopiq isitiladigan basseyn, sauna va massaj xizmatlari.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon">🚕</div>
+                    <h3>Aeroport Transferi</h3>
+                    <p>Aeroport va vokzaldan qulay avtomobillarda kutib olish.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon">📶</div>
+                    <h3>Yuqori Tezlikdagi Wi-Fi</h3>
+                    <p>Mehmonxonaning barcha hududlarida bepul va uzluksiz internet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bron qilish formasi -->
+    <section id="booking" class="section">
+        <div class="container">
+            <h2 class="section-title">Xonani Onlayn Bron Qilish</h2>
+            <p class="section-subtitle">Ma’lumotlaringizni kiriting, administratorimiz siz bilan bog‘lanadi</p>
+
+            <div class="booking-wrapper">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="fullName">F.I.Sh *</label>
+                        <input type="text" id="fullName" placeholder="Masalan: Mirzakarimov Muslimbek" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Telefon raqam *</label>
+                            <input type="tel" id="phone" placeholder="+998 90 123 45 67" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Mehmonlar soni</label>
+                            <select id="guests">
+                                <option value="1">1 kishi</option>
+                                <option value="2" selected>2 kishi</option>
+                                <option value="3">3 kishi</option>
+                                <option value="4">4 kishi (Oilaviy)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkIn">Kirish sanasi *</label>
+                            <input type="date" id="checkIn" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkOut">Chiqish sanasi *</label>
+                            <input type="date" id="checkOut" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="roomType">Xona turini tanlang</label>
+                        <select id="roomType">
+                            <option value="450000">Standart Ikki Kishilik (450 000 so'm / kecha)</option>
+                            <option value="850000">Junior Lyuks (850 000 so'm / kecha)</option>
+                            <option value="1500000">Qirollik VIP Suite (1 500 000 so'm / kecha)</option>
+                        </select>
+                    </div>
+
+                    <div class="total-box">
+                        <span>Taxminiy umumiy summa (<b id="nightsCount">1</b> kecha):</span>
+                        <strong id="totalPrice">450 000 so'm</strong>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Bronni tasdiqlash</button>
+                </form>
+
+                <!-- Bron tasdiqlanganda chiqadigan xabar -->
+                <div id="bookingResult" class="booking-result hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa va Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Grand Registon Hotel</h3>
+                <p>Manzil: Toshkent shahri, Amir Temur shoh ko‘chasi, 45-uy</p>
+            </div>
+            <div>
+                <h4>Aloqa uchun</h4>
+                <p>Telefon: +998 (71) 200-00-00</p>
+                <p>Email: info@grandregiston.uz</p>
+            </div>
+            <div>
+                <h4>Ish vaqti</h4>
+                <p>Qabulxona: 24/7 (Dam olish kunlarisiz)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Grand Registon Hotel. Barcha huquqlar himoyalangan. (Mustaqil ta'lim ishi)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
